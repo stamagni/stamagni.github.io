@@ -3,7 +3,7 @@ title: "Stable Envelopes, Vortex Moduli Spaces, and Verma Modules"
 collection: publications
 category: preprints
 permalink: /publication/stable-envelope-quasimap-grassmannian
-excerpt: 'In this paper, we construct stable envelopes in K-theory and elliptic cohomlogy of moduli spaces of quasimaps to Grassmannians $$\text{Gr}(n, 2n)$$. This geometrizes the XXZ spin chain with Verma modules at the sites, and was one of the first pieces of evidence that generalized cohomology theories of quasimap moduli spaces could admit tensor product structures similar to the one known to exist for Nakajima varieties. Namely, the K-theory of quasimaps to $$\text{Gr}(n, 2n)$$ is identified (at generic equivariant parameters) with a tensor product of $n$ $$\mathfrak{sl}_2$$ Verma modules. Similar statements, in much greater generality, follow from my more recent work.'
+excerpt: 'In this paper, we construct stable envelopes in K-theory and elliptic cohomlogy of moduli spaces of quasimaps to Grassmannians $$\text{Gr}(n, 2n)$$. This geometrizes the XXZ spin chain with Verma modules at the sites, and was one of the first pieces of evidence that generalized cohomology theories of quasimap moduli spaces could admit tensor product structures similar to the one known to exist for Nakajima varieties. Namely, the K-theory of quasimaps to $$\text{Gr}(n, 2n)$$ is identified (at generic equivariant parameters) with a tensor product of $$n$$ $$\mathfrak{sl}_2$$ Verma modules. Similar statements, in much greater generality, follow from my more recent work.'
 #date: 2023-11-06
 #venue: 'Journal 1'
 #slidesurl: 'https://academicpages.github.io/files/slides1.pdf'
